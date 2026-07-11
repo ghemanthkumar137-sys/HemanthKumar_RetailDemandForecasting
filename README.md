@@ -1,12 +1,12 @@
-# 🛒 Retail Demand Forecasting using Walmart Store Sales Data
+#  Retail Demand Forecasting using Walmart Store Sales Data
 
-## 📌 Project Overview
+##  Project Overview
 
 This project develops an end-to-end Machine Learning solution to forecast Walmart weekly sales using historical sales data and external business factors. The objective is to help retailers improve inventory planning, optimize promotions, and make better business decisions through accurate demand forecasting.
 
 ---
 
-## 🎯 Business Objective
+##  Business Objective
 
 Predict **Weekly Sales** for Walmart stores and departments by analyzing:
 
@@ -22,7 +22,7 @@ Predict **Weekly Sales** for Walmart stores and departments by analyzing:
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 Dataset: **Walmart Store Sales Forecasting (Kaggle)**
 
@@ -39,7 +39,7 @@ Target Variable:
 
 ---
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 - Python
 - Pandas
@@ -55,7 +55,7 @@ Target Variable:
 
 ---
 
-## 🔄 Project Workflow
+##  Project Workflow
 
 1. Data Loading
 2. Data Cleaning
@@ -73,7 +73,7 @@ Target Variable:
 
 ---
 
-## 📊 Exploratory Data Analysis
+##  Exploratory Data Analysis
 
 The following analyses were performed:
 
@@ -89,7 +89,7 @@ The following analyses were performed:
 
 ---
 
-## ⚙️ Feature Engineering
+##  Feature Engineering
 
 Created new features including:
 
@@ -108,7 +108,7 @@ Created new features including:
 
 ---
 
-## 🤖 Machine Learning Models
+##  Machine Learning Models
 
 The following models were trained and compared:
 
@@ -118,7 +118,7 @@ The following models were trained and compared:
 
 ---
 
-## 📈 Model Evaluation Metrics
+##  Model Evaluation Metrics
 
 Models were evaluated using:
 
@@ -132,7 +132,7 @@ TimeSeriesSplit Cross Validation was used for robust model evaluation.
 
 ---
 
-## 🔍 Model Explainability
+##  Model Explainability
 
 ### SHAP
 
@@ -144,7 +144,7 @@ LIME was used to explain individual predictions and improve model transparency.
 
 ---
 
-## 💼 Business Recommendations
+##  Business Recommendations
 
 - Increase inventory before holidays.
 - Optimize markdown campaigns.
@@ -154,7 +154,7 @@ LIME was used to explain individual predictions and improve model transparency.
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 HemanthKumar_RetailDemandForecasting/
@@ -177,7 +177,7 @@ HemanthKumar_RetailDemandForecasting/
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 Clone the repository:
 
@@ -205,7 +205,7 @@ Retail_Demand_Forecasting.ipynb
 
 ---
 
-## 📌 Results
+##  Results
 
 After comparing multiple models:
 
